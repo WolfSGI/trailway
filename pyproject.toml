@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools >= 77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trailway"
+version = "0.1a1"
+description = "Object resolution through path traversing and routing"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Souheil Chelfouh", email = "trollfot@gmail.com"},
+]
+requires-python = ">=3.13"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = [
+    "autorouting >= 0.4",
+    "signature_registries >= 0.3",
+    "wrapt",
+]
+
+[project.urls]
+Repository = "https://github.com/WolfSGI/trailway"
+Changelog = "https://github.com/WolfSGI/trailway/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["trailway"]
+namespaces = false
+
+[tool.setuptools.package-data]
+trailway = ["py.typed"]

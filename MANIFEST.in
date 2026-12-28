@@ -1,0 +1,8 @@
+graft src
+graft tests
+
+include *.md
+include LICENSE
+include pyproject.toml
+
+global-exclude __pycache__ *.py[cod] *~
